@@ -6,4 +6,4 @@ limnoria==2026.12.4
 lxml==6.2.1
 pytz==2026.6
 requests==2.34.2
-urllib3==2.8.0
+urllib3==2.8.1
