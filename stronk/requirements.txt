@@ -2,7 +2,7 @@ certifi==2026.11.20
 charset-normalizer==3.5.3
 idna==3.22
 jq==1.13.0
-limnoria==2026.12.4
+limnoria==2026.12.19
 lxml==6.2.1
 pytz==2026.6
 requests==2.34.2
