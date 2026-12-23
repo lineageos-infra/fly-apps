@@ -1,4 +1,7 @@
 repos:
+  - repo: LineageOS/announcements
+    workflows:
+      - check_reminders.yml
   - repo: LineageOS/devrel-ext
     workflows:
       - check_reminders.yml
