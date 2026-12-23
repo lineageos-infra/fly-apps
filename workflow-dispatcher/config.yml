@@ -1,0 +1,7 @@
+repos:
+  - repo: LineageOS/devrel-ext
+    workflows:
+      - check_reminders.yml
+  - repo: LineageOS/devrel-int
+    workflows:
+      - check_reminders.yml
